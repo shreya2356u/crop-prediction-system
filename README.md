@@ -1,79 +1,52 @@
-# 🌱 Crop Prediction System
+# Crop Prediction System
 
-A machine-learning project that recommends the **most suitable crop** for a field based on soil nutrients and weather conditions, helping farmers make data-driven decisions.
+This is a small machine learning project I made to predict which crop will be suitable for a farm. The prediction is based on soil values and weather values.
 
-## ✨ Features
+## Input values
 
-- Predicts suitable crops such as rice, maize, wheat, cotton, banana, chickpea, kidney beans, mango, grapes and coffee.
-- Trains and **compares two models** — Random Forest and Decision Tree — and automatically uses the more accurate one.
-- Prints model accuracy and a full classification report.
-- Interactive mode: enter your own soil/weather values and get a recommendation.
+- N - nitrogen in soil
+- P - phosphorus in soil
+- K - potassium in soil
+- temperature (in degree celsius)
+- humidity (in %)
+- ph of soil
+- rainfall (in mm)
 
-## 📊 Input Features
+## What I did
 
-| Feature | Meaning | Example |
-|---|---|---|
-| N | Nitrogen content in soil | 90 |
-| P | Phosphorus content in soil | 42 |
-| K | Potassium content in soil | 43 |
-| temperature | Temperature in °C | 20.8 |
-| humidity | Relative humidity in % | 82 |
-| ph | Soil pH value | 6.5 |
-| rainfall | Rainfall in mm | 202 |
+First I made sample data for crops like rice, maize, wheat, cotton, banana, chickpea, mango, grapes and coffee. Then I trained two models, Random Forest and Decision Tree, and compared their accuracy. The model with better accuracy is used for final prediction.
 
-## ⚙️ How It Works
+After training, the program also gives option to enter our own values and it will tell the recommended crop.
 
-1. A realistic sample agricultural dataset is generated from typical growing conditions for each crop.
-2. The data is split into training (80%) and testing (20%) sets.
-3. Random Forest and Decision Tree models are trained with scikit-learn.
-4. Their accuracies are compared; the best model is selected.
-5. The selected model predicts the crop for new soil/weather values.
+## How to run
 
-## 🛠️ Tech Stack
-
-- **Language:** Python
-- **Libraries:** scikit-learn, pandas, NumPy
-
-## ▶️ How to Run
-
-```bash
+```
 pip install -r requirements.txt
 python crop_prediction.py
 ```
 
-## 💡 Example
+## Example
 
-**Input:**
-
+Input:
 ```
-N=90, P=42, K=43, temperature=20.8°C, humidity=82%, pH=6.5, rainfall=202mm
+N=90, P=42, K=43, temperature=20.8, humidity=82, ph=6.5, rainfall=202
 ```
 
-**Output:**
-
+Output:
 ```
-Random Forest   accuracy: 9x.xx%
-Decision Tree   accuracy: 9x.xx%
+Random Forest accuracy: 9x.xx%
+Decision Tree accuracy: 9x.xx%
 Best model: Random Forest
 Recommended crop: rice
 ```
 
-## 📁 Project Structure
+## Files
 
-```
-crop-prediction-system/
-├── crop_prediction.py   # Dataset, training, comparison, prediction
-├── requirements.txt
-└── README.md
-```
+- `crop_prediction.py` - main code
+- `requirements.txt` - libraries needed
 
-## 🚀 Future Scope
+Libraries used are scikit-learn, pandas and numpy.
 
-- Train on a real agricultural dataset
-- Add more crops and regional data
-- Build a web interface for farmers
-- Fertiliser recommendation along with crop prediction
+In future I want to use real dataset and also make a simple website for this so farmers can use it easily.
 
-## 👩‍💻 Author
-
-**Shreya Mohanty** — B.Tech CSE (AI & ML) Student
+Made by Shreya Mohanty
