@@ -35,3 +35,16 @@ input { border-radius:11px; padding:13px; background:#fbfef9; }
 .chat-form { display:flex; gap:8px; padding:10px; }
 .chat-form input { margin:0; }
 .chat-form button { margin:0; padding:10px 16px; }
+.hero { position:relative; overflow:hidden; }
+.hero::before { content:'🌱 🌾 🚜 🌻 🥭 🌽'; position:absolute; left:0; right:0; bottom:12px; font-size:1.8rem; letter-spacing:18px; animation:floaty 3s ease-in-out infinite; }
+.hero::after { content:''; position:absolute; width:420px; height:420px; border-radius:50%; background:radial-gradient(circle,rgba(255,235,59,.5),transparent 65%); top:-180px; left:-100px; animation:glow 4s ease-in-out infinite alternate; }
+@keyframes floaty { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+@keyframes glow { from{transform:scale(1);opacity:.6} to{transform:scale(1.18);opacity:1} }
+@keyframes rise { from{opacity:0;transform:translateY(26px)} to{opacity:1;transform:translateY(0)} }
+.card { animation:rise .7s ease both; background:linear-gradient(180deg,#fff,#f7fcf3); transition:.25s; }
+.card:nth-child(2){animation-delay:.15s}
+.card:hover { transform:translateY(-4px); box-shadow:0 22px 44px rgba(27,94,32,.22); }
+.card h2::after { content:''; display:block; width:64px; height:5px; border-radius:4px; margin-top:8px; background:linear-gradient(90deg,#66bb6a,#fdd835); }
+.chat-fab { animation:floaty 2.6s ease-in-out infinite; }
+.lang-bar { border:2px solid #a5d6a7; }
+#result { animation:rise .5s ease both; }
