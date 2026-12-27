@@ -50,3 +50,11 @@ Libraries used are scikit-learn, pandas and numpy.
 In future I want to use real dataset and also make a simple website for this so farmers can use it easily.
 
 Made by Shreya Mohanty
+
+## Web demo
+
+I also made a simple website for this project so anyone can try it without running Python. Enter N, P, K, temperature, humidity, ph and rainfall, and it will recommend a crop. The website logic is similar to my Python project.
+
+Live demo: https://shreya2356u.github.io/crop-prediction-system/
+
+Web files are `index.html`, `style.css` and `script.js`. Python model file is `crop_prediction.py`.
